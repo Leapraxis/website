@@ -32,7 +32,13 @@ export default function Impressum() {
           <span style={{ fontSize: 14, opacity: 0.75 }}>(Berufsbezeichnung verliehen in der Bundesrepublik Deutschland in Hamburg)</span>
         </LegalBlock>
         <LegalP>
-          Die Approbation wurde am <strong style={{ color: ink }}>[TT.MM.JJJJ]</strong> vom Landesamt für Gesundheit und Soziales Hamburg erteilt.
+          Die Approbation wurde am <strong style={{ color: ink }}>30.01.2025</strong> von der Sozialbehörde Hamburg, Amt für Gesundheit, Landesprüfungsamt für Heilberufe verliehen.
+        </LegalP>
+        <LegalP>
+          Eintrag im Arztregister Hamburg: <strong style={{ color: ink }}>ENR 02/73479</strong>
+        </LegalP>
+        <LegalP>
+          Mitglied der Psychotherapeutenkammer Hamburg
         </LegalP>
         <LegalBlock label="Zuständige Kammer">
           Psychotherapeutenkammer Hamburg (PTK Hamburg)<br />

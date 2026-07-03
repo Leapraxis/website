@@ -6,7 +6,7 @@ export default function About() {
   return (
     <section id="ueber-mich" style={{ background: C.panel, padding: '88px 60px' }}>
       <span style={{ fontFamily: sans, fontSize: 13, fontWeight: 600, letterSpacing: '0.2em', textTransform: 'uppercase', color: C.accent }}>
-        Approbierte Psychotherapeutin
+        Approbierte psychologische Psychotherapeutin
       </span>
       <h2 style={{ fontFamily: serif, fontSize: 40, fontWeight: 400, color: C.ink, margin: '12px 0 24px', letterSpacing: '-0.02em' }}>
         Über mich

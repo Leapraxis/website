@@ -11,8 +11,7 @@ export default function Footer() {
           {[
             { label: 'Impressum', href: '/impressum' },
             { label: 'Datenschutz', href: '/datenschutz' },
-            { label: 'Praxisordnung', href: '/praxisordnung' },
-            { label: 'Kontakt', href: '#kontakt' },
+            { label: 'Kontakt', href: '/#kontakt' },
           ].map((item) => (
             <a key={item.label} href={item.href} style={{ cursor: 'pointer', color: C.inkSoft }}>
               {item.label}

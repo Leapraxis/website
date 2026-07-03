@@ -32,9 +32,14 @@ export default function Nav() {
 
   const scrollTo = (id: string) => {
     setMenuOpen(false);
-    setTimeout(() => {
-      document.getElementById(id)?.scrollIntoView({ behavior: 'smooth' });
-    }, 50);
+    const el = document.getElementById(id);
+    if (el) {
+      setTimeout(() => el.scrollIntoView({ behavior: 'smooth' }), 50);
+    } else {
+      // Auf Unterseiten (Impressum, Datenschutz) existieren die Sektionen nicht:
+      // zurück zur Startseite mit Anker.
+      window.location.href = `/#${id}`;
+    }
   };
 
   return (
