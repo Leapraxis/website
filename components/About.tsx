@@ -12,7 +12,7 @@ export default function About() {
         Über mich
       </h2>
       {[
-        'Ich bin Lea Savelsberg, approbierte Psychologische Psychotherapeutin mit Schwerpunkt Verhaltenstherapie. In meiner Arbeit verbinde ich wissenschaftlich fundierte Psychotherapie mit einer wertschätzenden und individuellen Begleitung.',
+        'Ich bin Lea Savelsberg, approbierte psychologische Psychotherapeutin mit Schwerpunkt Verhaltenstherapie. In meiner Arbeit verbinde ich wissenschaftlich fundierte Psychotherapie mit einer wertschätzenden und individuellen Begleitung.',
         'Schon früh hat mich interessiert, was Menschen bewegt, wie sie mit Herausforderungen umgehen und welche Wege sie finden, schwierige Lebensphasen zu bewältigen. Dieses Interesse an individuellen Lebensgeschichten und persönlichen Entwicklungsprozessen begleitet mich bis heute und hat meinen beruflichen Weg geprägt.',
         'Die Erfahrungen, die wir im Laufe unseres Lebens machen, prägen unser Denken, Fühlen und Handeln. Gleichzeitig verstehe ich Entwicklung und Veränderung als einen fortlaufenden Prozess. Die Verhaltenstherapie bietet die Möglichkeit, belastende Gedanken- und Verhaltensmuster besser zu verstehen, neue Erfahrungen zu sammeln und alternative Handlungsmöglichkeiten zu erproben. Diese Haltung prägt meine therapeutische Arbeit.',
         'Meine klinische Erfahrung habe ich sowohl auf psychiatrischen Stationen als auch in der ambulanten psychotherapeutischen Versorgung gesammelt. Heute begleite ich Menschen in meiner Privatpraxis.',
