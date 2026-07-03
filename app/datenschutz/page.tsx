@@ -19,7 +19,7 @@ export default function Datenschutz() {
       <LegalSection title="1. Verantwortliche Person">
         <LegalBlock label="Verantwortliche im Sinne der DSGVO">
           Lea Savelsberg<br />
-          Approbierte Psychologische Psychotherapeutin<br />
+          Approbierte psychologische Psychotherapeutin<br />
           Osterstraße 124, 20255 Hamburg<br />
           E-Mail: <a href="mailto:praxis@savelsberg-psychotherapie.de" style={{ color: accent }}>praxis@savelsberg-psychotherapie.de</a><br />
           Telefon: 0172 691 87 09

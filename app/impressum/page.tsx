@@ -16,7 +16,7 @@ export default function Impressum() {
       <LegalSection title="Angaben zur Person">
         <LegalBlock label="Praxisinhaberin">
           Lea Savelsberg<br />
-          Approbierte Psychologische Psychotherapeutin<br />
+          Approbierte psychologische Psychotherapeutin<br />
           Osterstraße 124<br />
           20255 Hamburg
         </LegalBlock>
