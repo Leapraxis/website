@@ -1,13 +1,14 @@
 # Lea Savelsberg – Psychotherapeutin Hamburg
 
-Lea Savelsberg ist approbierte Psychologische Psychotherapeutin mit dem Schwerpunkt Kognitive Verhaltenstherapie. Sie betreibt eine Privatpraxis in Hamburg.
+Lea Savelsberg ist approbierte Psychologische Psychotherapeutin mit dem Schwerpunkt Kognitive Verhaltenstherapie. Sie betreibt eine Privatpraxis im Hamburger Stadtteil Eimsbüttel.
 
 ## Praxis
 
 - Name: Privatpraxis Lea Savelsberg
-- Adresse: Osterstraße 124, 20255 Hamburg, Deutschland
+- Adresse: Osterstraße 124, 20255 Hamburg (Eimsbüttel), Deutschland
+- Anbindung: U2 Osterstraße, 2 Minuten Fußweg
 - E-Mail: praxis@savelsberg-psychotherapie.de
-- Website: https://www.lea-savelsberg.de
+- Website: https://www.savelsberg-psychotherapie.de
 
 ## Zielgruppe
 
@@ -15,9 +16,9 @@ Ausschließlich Erwachsene. Keine Behandlung von Kindern oder Jugendlichen.
 - Privatversicherte (PKV)
 - Beihilfeberechtigte und Heilfürsorgeempfänger
 - Selbstzahlerinnen und Selbstzahler
-- Gesetzlich Versicherte unter bestimmten Umständen (als Selbstzahler)
+- Gesetzlich Versicherte unter bestimmten Voraussetzungen im Kostenerstattungsverfahren (§ 13 Abs. 3 SGB V) oder als Selbstzahler
 
-Keine kassenärztliche Zulassung.
+Keine kassenärztliche Zulassung. Eine Abrechnung mit gesetzlichen Krankenkassen ist ausschließlich im Rahmen des Kostenerstattungsverfahrens möglich.
 
 ## Leistungen
 
@@ -36,7 +37,7 @@ Keine kassenärztliche Zulassung.
 
 ## Kosten & Abrechnung
 
-- Abrechnung nach der Gebührenordnung für Ärzte (GOÄ/GOP)
+- Abrechnung nach der Gebührenordnung für Psychotherapeutinnen und Psychotherapeuten (GOP)
 - Privatversicherte reichen Rechnungen bei ihrer PKV ein (Erstattung je nach Tarif)
 - Selbstzahler: individuelle Honorarvereinbarung
 - Therapiekosten können unter Umständen steuerlich als außergewöhnliche Belastung abgesetzt werden

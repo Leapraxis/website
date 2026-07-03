@@ -13,7 +13,7 @@ export default function MapSection() {
   const [consented, setConsented] = useState(false);
 
   return (
-    <section style={{ padding: '88px 60px', background: C.bg }}>
+    <section id="anfahrt" style={{ padding: '88px 60px', background: C.bg }}>
       <div style={{ borderRadius: 24, overflow: 'hidden', border: `1px solid ${C.line}`, background: '#fff' }}>
         {/* Info-Leiste */}
         <address style={{ padding: '36px 44px', display: 'flex', flexWrap: 'wrap', alignItems: 'center', justifyContent: 'space-between', gap: 20, fontStyle: 'normal', borderBottom: `1px solid ${C.line}` }}>
@@ -25,7 +25,7 @@ export default function MapSection() {
               Anfahrt
             </h2>
             <div style={{ fontFamily: sans, fontSize: 16, color: C.inkSoft }}>
-              Osterstraße 124 · 20255 Hamburg
+              Osterstraße 124 · 20255 Hamburg-Eimsbüttel
             </div>
           </div>
           <div style={{ display: 'flex', flexWrap: 'wrap', gap: 10, alignItems: 'center' }}>

@@ -3,6 +3,7 @@ import { Analytics } from '@vercel/analytics/next';
 import './globals.css';
 
 export const metadata: Metadata = {
+  metadataBase: new URL('https://www.savelsberg-psychotherapie.de'),
   title: 'Lea Savelsberg – Psychotherapeutin Hamburg | Privatpraxis',
   description: 'Verhaltenstherapeutische Einzeltherapie für Erwachsene in Hamburg. Approbierte Psychologische Psychotherapeutin. Privatpatienten und Selbstzahler.',
   keywords: [
@@ -24,7 +25,7 @@ export const metadata: Metadata = {
     siteName: 'Privatpraxis Lea Savelsberg',
     images: [
       {
-        url: 'https://www.savelsberg-psychotherapie.de/Lea_savelsberg_photo.jpeg',
+        url: 'https://www.savelsberg-psychotherapie.de/og-image.jpg',
         width: 1200,
         height: 630,
         alt: 'Lea Savelsberg – Approbierte Psychologische Psychotherapeutin Hamburg',
@@ -32,7 +33,13 @@ export const metadata: Metadata = {
     ],
   },
   alternates: {
-    canonical: 'https://www.lea-savelsberg.de',
+    canonical: 'https://www.savelsberg-psychotherapie.de',
+  },
+  twitter: {
+    card: 'summary_large_image',
+    title: 'Lea Savelsberg – Psychotherapeutin Hamburg | Privatpraxis',
+    description: 'Verhaltenstherapeutische Einzeltherapie für Erwachsene in Hamburg. Approbierte Psychologische Psychotherapeutin. Privatpatienten und Selbstzahler.',
+    images: ['https://www.savelsberg-psychotherapie.de/og-image.jpg'],
   },
   robots: {
     index: true,
@@ -50,10 +57,10 @@ const jsonLd = {
   '@graph': [
     {
       '@type': ['Physician', 'LocalBusiness'],
-      '@id': 'https://www.lea-savelsberg.de/#practice',
+      '@id': 'https://www.savelsberg-psychotherapie.de/#practice',
       name: 'Privatpraxis Lea Savelsberg',
       description: 'Approbierte Psychologische Psychotherapeutin (Verhaltenstherapie) in Hamburg. Einzeltherapie für Erwachsene, Privatpatienten und Selbstzahler.',
-      url: 'https://www.lea-savelsberg.de',
+      url: 'https://www.savelsberg-psychotherapie.de',
       email: 'praxis@savelsberg-psychotherapie.de',
       address: {
         '@type': 'PostalAddress',
@@ -74,14 +81,15 @@ const jsonLd = {
         { '@type': 'MedicalTherapy', name: 'Krisenintervention' },
       ],
       priceRange: '€€',
-      paymentAccepted: 'Privatversicherung, Selbstzahler',
+      paymentAccepted: 'Privatversicherung (PKV), Beihilfe, Heilfürsorge, Selbstzahler, Kostenerstattungsverfahren (GKV)',
+      areaServed: 'Hamburg',
     },
     {
       '@type': 'Person',
-      '@id': 'https://www.lea-savelsberg.de/#person',
+      '@id': 'https://www.savelsberg-psychotherapie.de/#person',
       name: 'Lea Savelsberg',
       jobTitle: 'Approbierte Psychologische Psychotherapeutin',
-      worksFor: { '@id': 'https://www.lea-savelsberg.de/#practice' },
+      worksFor: { '@id': 'https://www.savelsberg-psychotherapie.de/#practice' },
       knowsAbout: ['Verhaltenstherapie', 'Angststörungen', 'Depression', 'Burnout', 'Krisenintervention'],
       alumniOf: [
         { '@type': 'CollegeOrUniversity', name: 'Medical School Hamburg' },
@@ -97,7 +105,7 @@ const jsonLd = {
           name: 'Wer übernimmt die Kosten der Therapie?',
           acceptedAnswer: {
             '@type': 'Answer',
-            text: 'Meine Praxis ist eine reine Privatpraxis. Die Kosten werden von privaten Krankenversicherungen (PKV) oder direkt von Ihnen als Selbstzahler übernommen. Gesetzlich Versicherte können in der Regel keine Kostenerstattung beantragen.',
+            text: 'Meine Praxis ist eine Privatpraxis. Die Kosten werden von privaten Krankenversicherungen (PKV), Beihilfe und Heilfürsorge übernommen oder direkt von Ihnen als Selbstzahlerin bzw. Selbstzahler getragen. Gesetzlich Versicherte können unter bestimmten Voraussetzungen eine Kostenerstattung nach § 13 Abs. 3 SGB V bei ihrer Krankenkasse beantragen.',
           },
         },
         {
@@ -105,7 +113,7 @@ const jsonLd = {
           name: 'Kann ich die Therapiekosten von der Steuer absetzen?',
           acceptedAnswer: {
             '@type': 'Answer',
-            text: 'Ja, unter bestimmten Voraussetzungen. Therapiekosten können als außergewöhnliche Belastung in der Einkommensteuererklärung geltend gemacht werden. Als Soloselbstständige lohnt es sich, dies mit der Steuerberatung zu besprechen.',
+            text: 'Ja, unter bestimmten Voraussetzungen. Therapiekosten können als außergewöhnliche Belastung in der Einkommensteuererklärung geltend gemacht werden. Es lohnt sich, dies mit der Steuerberatung zu besprechen.',
           },
         },
         {
@@ -113,7 +121,7 @@ const jsonLd = {
           name: 'Brauche ich eine Überweisung oder Genehmigung der Krankenkasse?',
           acceptedAnswer: {
             '@type': 'Answer',
-            text: 'Nein. Als Privatpatientin oder -patient bzw. Selbstzahler können Sie direkt bei mir anfragen – ohne Überweisung und ohne Genehmigungsverfahren.',
+            text: 'Als Privatpatientin oder -patient bzw. Selbstzahler können Sie direkt bei mir anfragen – ohne Überweisung und ohne Genehmigungsverfahren. Nur beim Kostenerstattungsverfahren für gesetzlich Versicherte ist vorab eine Genehmigung der Krankenkasse erforderlich.',
           },
         },
         {
@@ -121,7 +129,7 @@ const jsonLd = {
           name: 'Kann ich Termine flexibel legen – zum Beispiel früh morgens oder abends?',
           acceptedAnswer: {
             '@type': 'Answer',
-            text: 'Ja. Nach Absprache sind Früh- und Spättermine möglich. Besonders für Soloselbstständige finden wir gemeinsam einen Rhythmus, der zum Arbeitsalltag passt.',
+            text: 'Ja. Nach Absprache sind Früh- und Spättermine möglich. Wir finden gemeinsam einen Rhythmus, der zu Ihrem Alltag passt.',
           },
         },
       ],

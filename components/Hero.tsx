@@ -58,6 +58,9 @@ export default function Hero() {
             <img
               src="/Lea_savelsberg_photo.jpeg"
               alt="Lea Savelsberg – Approbierte Psychologische Psychotherapeutin Hamburg"
+              width={770}
+              height={1000}
+              fetchPriority="high"
               style={{ width: '100%', height: '100%', objectFit: 'cover', objectPosition: 'center top', display: 'block' }}
             />
           </div>
