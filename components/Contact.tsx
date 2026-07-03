@@ -11,6 +11,7 @@ const details = [
   ['Telefon', '0172 691 87 09', 'tel:+491726918709'],
   ['E-Mail', 'praxis@savelsberg-psychotherapie.de', 'mailto:praxis@savelsberg-psychotherapie.de'],
   ['Adresse', 'Osterstraße 124, 20255 Hamburg', null],
+  ['Termine', 'Nach Vereinbarung', null],
 ];
 
 export default function Contact() {
