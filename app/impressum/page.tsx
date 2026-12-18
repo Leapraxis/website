@@ -22,7 +22,7 @@ export default function Impressum() {
         </LegalBlock>
         <LegalBlock label="Kontakt">
           Telefon: <a href="tel:+491726918709" style={{ color: 'inherit' }}>0172 691 87 09</a><br />
-          E-Mail: <a href="mailto:praxis@savelsberg-psychotherapie.de" style={{ color: 'inherit' }}>praxis@savelsberg-psychotherapie.de</a>
+          E-Mail: <a href="mailto:praxis-savelsberg@mailbox.org" style={{ color: 'inherit' }}>praxis-savelsberg@mailbox.org</a>
         </LegalBlock>
       </LegalSection>
 

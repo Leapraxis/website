@@ -1,5 +1,5 @@
 // Zentrale Kontaktdaten – an einer Stelle pflegen.
-export const EMAIL = 'praxis@savelsberg-psychotherapie.de';
+export const EMAIL = 'praxis-savelsberg@mailbox.org';
 
 // Reiner mailto-Link (z. B. für die Anzeige der Adresse).
 export const MAILTO = `mailto:${EMAIL}`;

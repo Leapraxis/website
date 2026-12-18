@@ -61,7 +61,7 @@ const jsonLd = {
       name: 'Privatpraxis Lea Savelsberg',
       description: 'Approbierte Psychologische Psychotherapeutin (Verhaltenstherapie) in Hamburg. Einzeltherapie für Erwachsene, Privatpatienten und Selbstzahler.',
       url: 'https://www.savelsberg-psychotherapie.de',
-      email: 'praxis@savelsberg-psychotherapie.de',
+      email: 'praxis-savelsberg@mailbox.org',
       address: {
         '@type': 'PostalAddress',
         streetAddress: 'Osterstraße 124',

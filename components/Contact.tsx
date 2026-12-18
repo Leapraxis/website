@@ -9,7 +9,7 @@ const grain = "url(\"data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg
 
 const details = [
   ['Telefon', '0172 691 87 09', 'tel:+491726918709'],
-  ['E-Mail', 'praxis@savelsberg-psychotherapie.de', 'mailto:praxis@savelsberg-psychotherapie.de'],
+  ['E-Mail', 'praxis-savelsberg@mailbox.org', 'mailto:praxis-savelsberg@mailbox.org'],
   ['Adresse', 'Osterstraße 124, 20255 Hamburg', null],
   ['Termine', 'Nach Vereinbarung', null],
 ];
@@ -25,8 +25,11 @@ export default function Contact() {
             <h2 style={{ fontFamily: serif, fontSize: 46, fontWeight: 400, color: C.bg, margin: 0, lineHeight: 1.05, letterSpacing: '-0.02em' }}>
               Kontakt
             </h2>
-            <p style={{ fontFamily: sans, fontSize: 17.5, lineHeight: 1.6, color: 'rgba(251,249,244,0.72)', maxWidth: 380, margin: '20px 0 32px' }}>
+            <p style={{ fontFamily: sans, fontSize: 17.5, lineHeight: 1.6, color: 'rgba(251,249,244,0.72)', maxWidth: 380, margin: '20px 0 16px' }}>
               Am besten bin ich per E-Mail erreichbar. Schreiben Sie mir gerne eine kurze Nachricht – ich melde mich für einen ersten, unverbindlichen Gesprächstermin.
+            </p>
+            <p style={{ fontFamily: sans, fontSize: 15, lineHeight: 1.6, color: 'rgba(251,249,244,0.55)', maxWidth: 380, margin: '0 0 32px' }}>
+              Ihre Anfrage wird selbstverständlich vertraulich behandelt. Als approbierte Psychotherapeutin unterliege ich der gesetzlichen Schweigepflicht, bereits ab der ersten Kontaktaufnahme.
             </p>
             <a
               href={MAILTO_TERMIN}

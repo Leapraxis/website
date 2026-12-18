@@ -152,7 +152,7 @@ export default function Nav() {
             </a>
             <div style={{ fontFamily: sans, fontSize: 14, color: 'rgba(251,249,244,0.55)', lineHeight: 1.7 }}>
               <a href="tel:+491726918709" style={{ color: 'inherit', display: 'block' }}>0172 691 87 09</a>
-              <a href="mailto:praxis@savelsberg-psychotherapie.de" style={{ color: 'inherit', display: 'block' }}>praxis@savelsberg-psychotherapie.de</a>
+              <a href="mailto:praxis-savelsberg@mailbox.org" style={{ color: 'inherit', display: 'block' }}>praxis-savelsberg@mailbox.org</a>
             </div>
           </div>
         </div>

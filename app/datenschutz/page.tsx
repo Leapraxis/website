@@ -21,7 +21,7 @@ export default function Datenschutz() {
           Lea Savelsberg<br />
           Approbierte psychologische Psychotherapeutin<br />
           Osterstraße 124, 20255 Hamburg<br />
-          E-Mail: <a href="mailto:praxis@savelsberg-psychotherapie.de" style={{ color: accent }}>praxis@savelsberg-psychotherapie.de</a><br />
+          E-Mail: <a href="mailto:praxis-savelsberg@mailbox.org" style={{ color: accent }}>praxis-savelsberg@mailbox.org</a><br />
           Telefon: 0172 691 87 09
         </LegalBlock>
       </LegalSection>
@@ -73,6 +73,9 @@ export default function Datenschutz() {
         </LegalP>
         <LegalP>
           <strong style={{ color: ink }}>Rechtsgrundlage:</strong> Art. 6 Abs. 1 lit. b DSGVO, soweit die Anfrage der Anbahnung eines Behandlungsverhältnisses dient. In anderen Fällen erfolgt die Verarbeitung auf Grundlage von Art. 6 Abs. 1 lit. f DSGVO. Die Daten werden gelöscht, sobald sie für die Bearbeitung Ihrer Anfrage nicht mehr erforderlich sind und keine gesetzlichen Aufbewahrungspflichten entgegenstehen.
+        </LegalP>
+        <LegalP>
+          Für die E-Mail-Kommunikation nutze ich den deutschen Anbieter mailbox.org (Heinlein Hosting GmbH, Berlin). Die Verarbeitung der E-Mails erfolgt ausschließlich auf Servern in Deutschland.
         </LegalP>
         <LegalP>
           Bitte beachten Sie, dass die Datenübertragung im Internet Sicherheitsrisiken aufweisen kann. Trotz angemessener technischer und organisatorischer Maßnahmen kann ein vollständiger Schutz der übermittelten Daten nicht gewährleistet werden.
